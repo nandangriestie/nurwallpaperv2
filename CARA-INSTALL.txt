@@ -1,0 +1,31 @@
+====================================================================
+  NUR LIVE WALLPAPER PRO v2.0 - PAKET INSTALLER WINDOWS (10 / 11)
+====================================================================
+
+CARA INSTALL (TANPA PERLU SETTING TAMBAHAN / TANPA NODE.JS):
+1. Klik 2x file:  Nur-Live-Wallpaper-Pro-Setup.exe
+   (Jika muncul jendela Windows SmartScreen "Windows protected your PC",
+    klik "More info" lalu klik "Run anyway").
+2. Klik tombol hijau "Instal Sekarang".
+3. Selesai! Live Wallpaper 3D Masjid Nabawi & Masjidil Haram beserta
+   Dynamic Island langsung aktif otomatis di desktop Anda.
+
+FITUR YANG OTOMATIS AKTIF SETELAH INSTALL:
+- Tertanam otomatis sebagai Live Wallpaper di belakang jendela Windows.
+- Lokasi, Jadwal Shalat 5 Waktu + Duha, Cuaca, dan Kalender Hijriah
+  terdeteksi otomatis sesuai wilayah Anda.
+- Dynamic Island pintar (auto-hide saat membuka aplikasi lain, grafik
+  suara YouTube/Musik real-time, notifikasi Adzan, Puasa Sunnah Daud /
+  Senin-Kamis / Yaumul Bidh, serta Pengingat Minum Air Putih).
+- Otomatis berjalan setiap kali Windows dinyalakan.
+
+TIPS PENGGUNAAN CEPAT:
+- Klik kanan di area kosong wallpaper desktop untuk membuka Pengaturan,
+  mengganti ukuran ikon (S / M / L / XL), atau mengganti background.
+- Atau klik ikon bulan sabit "Nur Live Wallpaper Pro" di System Tray
+  (pojok kanan bawah dekat jam Windows).
+
+CARA UNINSTALL (HAPUS INSTALASI):
+- Buka Windows Settings -> Apps -> Installed Apps -> cari
+  "Nur Live Wallpaper Pro" -> pilih Uninstall.
+====================================================================
